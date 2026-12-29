@@ -140,7 +140,7 @@ class Optimizer:
                 if isinstance(termination, Termination):
                     self.termination = termination
                 elif type(termination) == dict:
-                    self.termination = Termination(log_to = self.problem.log_to, log_file = self.problem.log_file, **termination}
+                    self.termination = Termination(log_to = self.problem.log_to, log_file = self.problem.log_file, **termination)
                     options.update(termination)
                 else:
                     raise ValueError("Termination needs to be a dict or an instance of Termination class.")
